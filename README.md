@@ -13,6 +13,7 @@ Flutter · Dart · Cloud Firestore (pairing metadata) · mDNS/NSD · HTTP file s
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![LAN](https://img.shields.io/badge/Transfer-LAN%20HTTP-5B8DEF)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -33,6 +34,14 @@ Flutter · Dart · Cloud Firestore (pairing metadata) · mDNS/NSD · HTTP file s
 </p>
 
 Smart Transfer is a utility for copying files between two phones you control. File bytes stay on the local network between the two devices; a cloud database holds pairing metadata only (device names, a short code, LAN address and session status), not the transferred files. This portfolio describes engineering behaviour only. It does not quote store marketing about speed, security or encryption, and it does not treat in-app premium copy as a performance guarantee.
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Smart Transfer](https://futurewatch.co/contact?type=product&ref=smart-transfer) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
